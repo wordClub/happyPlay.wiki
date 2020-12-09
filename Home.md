@@ -1,5 +1,7 @@
-Happy Word Club:
+Keep8 Word play:
 
-An application for children to learn English words, easy and happy game design, let children quickly master English words, come and join us
+英语单词小游戏，学单词，少儿学习英语单词小游戏。
 
-Technical support email：gakdprlumyde@hotmail.com
+联系邮箱：ysle1302@163.com
+
+联系QQ:1207920
